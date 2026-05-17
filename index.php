@@ -21,6 +21,7 @@ $tarefas = $stmt->fetchAll();
         <th>Título</th>
         <th>Status</th>
         <th>Data</th>
+        <th>Endereço</th>
         <th>Ações</th>
     </tr>
 
@@ -37,6 +38,8 @@ $tarefas = $stmt->fetchAll();
         </td>
 
         <td><?=$t["data_criacao"]?></td>
+
+        <td><?=$t["endereco"]?></td>
 
         <td>
             <a href="editar.php?id=<?=$t["id"]?>" class="btn btn-primary btn-sm">Editar</a>
